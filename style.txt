@@ -1,0 +1,13 @@
+/* Scrollbar */
+body::-webkit-scrollbar {
+  width: 6px;
+}
+body::-webkit-scrollbar-thumb {
+  background-color: rgba(100,100,100,0.5);
+  border-radius: 3px;
+}
+
+/* Status colors */
+.status-live { color: #22c55e; font-weight: bold; }
+.status-idle { color: #facc15; font-weight: bold; }
+.status-offline { color: #f87171; font-weight: bold; }
